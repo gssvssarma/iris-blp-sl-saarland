@@ -1,0 +1,831 @@
+{
+ "documents": {
+  "https://geoportal.saarland.de/bplan/Blieskastel/BBPL_Begruendung/BBPL_Begruendung_PDF_Blieskastel/NW_05_07_Bei_der_Wuerzbachhalle_Begruendung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Blieskastel/BBPL_Textteil/BBPL_Textteil_PDF_Blieskastel/AH_01_07_Im_Baergarten_Krummaecker_7_Aenderung.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Blieskastel/BBPL_Textteil/BBPL_Textteil_PDF_Blieskastel/AH_01_08_Im_Baergarten_Krummaecker_8_Aenderung_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Blieskastel/BBPL_Textteil/BBPL_Textteil_PDF_Blieskastel/BK_02_03_Auf_dem_Han_Franz_Karl_Weg.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Blieskastel/BBPL_Textteil/BBPL_Textteil_PDF_Blieskastel/BK_16_02_Altstadt_Blieskastel_2_Aenderung.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Blieskastel/BBPL_Textteil/BBPL_Textteil_PDF_Blieskastel/BS_07_00_Im_Allmend_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Blieskastel/BBPL_Textteil/BBPL_Textteil_PDF_Blieskastel/MB_03_09_Auf_Scharlen_9_Aenderung.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Blieskastel/BBPL_Textteil/BBPL_Textteil_PDF_Blieskastel/NW_05_07_Bei_der_Wuerzbachhalle_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Blieskastel/BBPL_Textteil/BBPL_Textteil_PDF_Blieskastel/WH_08_03_Bliesaue_II_BA.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Bous/BBPL_Textteil/BBPL_Textteil_PDF_Bous/Bommersbacher_Hof_Satzung_20170822.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Bous/BBPL_Textteil/BBPL_Textteil_PDF_Bous/Gewerbe_und_Dienstleistungspark_Bahnhof_Bous_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Dillingen/BBPL_Begruendung/039_0_Innenstadt_oestl_Teil_Begruendung.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Dillingen/BBPL_Textteil/BBPL_Textteil_PDF_Dillingen/038_0_Huettenwerkstrasse_Oestlicher_Teil.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Dillingen/BBPL_Textteil/BBPL_Textteil_PDF_Dillingen/073_0_Photovoltaikanlage_Rosselstein.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Dillingen/BBPL_Textteil/BBPL_Textteil_PDF_Dillingen/711_0_Solarpark_Diefflen_II.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Eppelborn/BBPL_Begruendung_PDF_Eppelborn/Garagenanlagen_zum_Sportplatz_Wiesbach_Begruendung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Eppelborn/BBPL_Textteil_PDF_Eppelborn/157_1_Ortsmitte_Dirmingen_1_Teilaenderung_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Eppelborn/BBPL_Textteil_PDF_Eppelborn/20220929_Fahne_Satzung_BP_EPP_BP_KINHUM_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Eppelborn/BBPL_Textteil_PDF_Eppelborn/20220929_Fahne_Satzung_EPP_BP_WIESBACH_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Eppelborn/BBPL_Textteil_PDF_Eppelborn/Auf_Wacken_2_BA.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Eppelborn/BBPL_Textteil_PDF_Eppelborn/Auf_Wacken_2_BA_1_Aenderung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Eppelborn/BBPL_Textteil_PDF_Eppelborn/Auf_dem_Roth_Ergaenzungssatzung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Eppelborn/BBPL_Textteil_PDF_Eppelborn/Garagenanlagen_zum_Sportplatz_Wiesbach_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Eppelborn/BBPL_Textteil_PDF_Eppelborn/Illtalstrasse_Ergaenzungssatzung_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Eppelborn/BBPL_Textteil_PDF_Eppelborn/Oestlicher_Ortsrand_Macherbach_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Eppelborn/BBPL_Textteil_PDF_Eppelborn/Parkplatz_H1_Landheim_Wiesbach_Texte.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Eppelborn/BBPL_Textteil_PDF_Eppelborn/Solarpark_Dirmingen.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Eppelborn/BBPL_Textteil_PDF_Eppelborn/Thalexweilerstrasse_47_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Friedrichsthal/BBPL_Textteil/BBPL_Textteil_PDF_Friedrichsthal/An_der_Geisswies_1_Aenderung_Nr_206.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Friedrichsthal/BBPL_Textteil/BBPL_Textteil_PDF_Friedrichsthal/Gartenstrasse_0_text.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Friedrichsthal/BBPL_Textteil/BBPL_Textteil_PDF_Friedrichsthal/Lidl_Markt_Friedrichsthal_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Friedrichsthal/BBPL_Textteil/BBPL_Textteil_PDF_Friedrichsthal/Stadtteil_Maybach_462_1_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Friedrichsthal/BBPL_Textteil/BBPL_Textteil_PDF_Friedrichsthal/Stadtteil_Maybach_462_2_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Grossrosseln/BBPL_Textteil/BBPL_Textteil_PDF_Grossrosseln/10505_zw_Forst_u_Tulpenstr_Teilber_Friedr_Ebert_Strasse_1_Aenderung_Texte.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Grossrosseln/BBPL_Textteil/BBPL_Textteil_PDF_Grossrosseln/20500_Ortsmitte_Emmersweiler_Texte.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Grossrosseln/BBPL_Textteil/BBPL_Textteil_PDF_Grossrosseln/50701_Dorfwies_1_Aenderung_Texte.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Grossrosseln/BBPL_Textteil/BBPL_Textteil_PDF_Grossrosseln/60700_Ortsmitte_Sankt_Nikolaus_Texte.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Heusweiler/BBPL_Textteil/BBPL_Textteil_PDF_Heusweiler/Agri_Solarpark_Obersalbach_Kurhof_Hirtel_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Heusweiler/BBPL_Textteil/BBPL_Textteil_PDF_Heusweiler/Dorfstrasse_0_text.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Heusweiler/BBPL_Textteil/BBPL_Textteil_PDF_Heusweiler/Ehemaliges_Schwimmbad_2_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Heusweiler/BBPL_Textteil/BBPL_Textteil_PDF_Heusweiler/Erweiterung_Betriebsgelaende_Fa_Jeras_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Heusweiler/BBPL_Textteil/BBPL_Textteil_PDF_Heusweiler/Grundschule_Dilsburg_1_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Heusweiler/BBPL_Textteil/BBPL_Textteil_PDF_Heusweiler/HO_180_Erweiterung_Blumenstrasse.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Heusweiler/BBPL_Textteil/BBPL_Textteil_PDF_Heusweiler/H_163_Jungs_Wies_III_Aenderung.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Heusweiler/BBPL_Textteil/BBPL_Textteil_PDF_Heusweiler/H_270_Trierer_Strasse_89_91.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Heusweiler/BBPL_Textteil/BBPL_Textteil_PDF_Heusweiler/Handwerkerpark_1_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Heusweiler/BBPL_Textteil/BBPL_Textteil_PDF_Heusweiler/Industrie_und_Gewerbepark_Eiweiler_Nord.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Heusweiler/BBPL_Textteil/BBPL_Textteil_PDF_Heusweiler/NS_03_Hinter_dem_Krepp_2_BA_10_Aenderung.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Heusweiler/BBPL_Textteil/BBPL_Textteil_PDF_Heusweiler/Seniorenwohnheim_Kita_Schillerstr_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Heusweiler/BBPL_Textteil/BBPL_Textteil_PDF_Heusweiler/Solarpark_A8_Heusweiler.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Heusweiler/BBPL_Textteil/BBPL_Textteil_PDF_Heusweiler/WA_031_Auf_Hirtenwies.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Heusweiler/BBPL_Textteil/BBPL_Textteil_PDF_Heusweiler/Wohngebiet_am_Westfeld_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Heusweiler/BBPL_Textteil/BBPL_Textteil_PDF_Heusweiler/Wohngebiet_am_ehemaligen_Schwimmbad.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Heusweiler/BBPL_Textteil/BBPL_Textteil_PDF_Heusweiler/Wohngebiet_am_ehemaligen_Schwimmbad_1_Aenderung.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Heusweiler/BBPL_Textteil/BBPL_Textteil_PDF_Heusweiler/Wohnpark_Grosswaldstrasse_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Homburg/BBPL_Textteil/BBPL_Textteil_PDF_Homburg/704_01_Kleines_Hammerloch_1_Aenderung_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Homburg/BBPL_Textteil/BBPL_Textteil_PDF_Homburg/704_02_Kleines_Hammerloch_2_Aenderung_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Illingen/BBPL_Plan/BBPL_Plan_PDF_Illingen/10043112_002_00_Auf_der_Herzstrasse_Ergaenzungssatzung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kirkel/BBPL_Begruendung/BBPL_Begruendung_PDF_Kirkel/Bplan_Am_Muehlenweiher_15_Aenderung_10045115_05_15_Plan_Begruendung.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Kirkel/BBPL_Begruendung/BBPL_Begruendung_PDF_Kirkel/Bplan_Am_Neunkircher_Weg_7_Aenderung_10045115_06_07_Plan_Begruendung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kirkel/BBPL_Begruendung/BBPL_Begruendung_PDF_Kirkel/Bplan_Am_Weiherhuegel_10045115_10_Plan_Begruendung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kirkel/BBPL_Begruendung/BBPL_Begruendung_PDF_Kirkel/Bplan_Am_Weiherhuegel_1_Aenderung_10045115_10_01_Plan_Begruendung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kirkel/BBPL_Begruendung/BBPL_Begruendung_PDF_Kirkel/Bplan_Bexbacher_Strasse_Ortsstrasse_10045115_26_Plan_Begruendung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kirkel/BBPL_Begruendung/BBPL_Begruendung_PDF_Kirkel/Bplan_Bexbacher_Strasse_Ortsstrasse_1_Aenderung_10045115_26_01_Plan_Begruendung.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Kirkel/BBPL_Begruendung/BBPL_Begruendung_PDF_Kirkel/Bplan_Friedrichstrasse_Lagerhalle_mit_Lager_u_Stellplaetzen_10045115_28_Plan_Begruendung.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Kirkel/BBPL_Begruendung/BBPL_Begruendung_PDF_Kirkel/Bplan_Im_Talgarten_8_Aenderung_10045115_38_08_Plan_Begruendung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kirkel/BBPL_Begruendung/BBPL_Begruendung_PDF_Kirkel/Bplan_In_den_sechs_Morgen_4_Aenderung_10045115_41_04_Plan_Begruendung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kirkel/BBPL_Begruendung/BBPL_Begruendung_PDF_Kirkel/Bplan_In_der_Schlehhecke_8_Aenderung_10045115_43_08_Plan_Begruendung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kirkel/BBPL_Begruendung/BBPL_Begruendung_PDF_Kirkel/Bplan_Kirchenstrasse_im_Ortsteil_Limbach_10045115_45_Plan_Begruendung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kirkel/BBPL_Begruendung/BBPL_Begruendung_PDF_Kirkel/Bplan_Mehrfamilienhaus_auf_dem_Hoefchen_10045115_46_Plan_Begruendung.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Kirkel/BBPL_Begruendung/BBPL_Begruendung_PDF_Kirkel/Bplan_Oestliche_Kaiserstrasse_10045115_50_Plan_Begruendung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kirkel/BBPL_Begruendung/BBPL_Begruendung_PDF_Kirkel/Bplan_Ruthenweg_West_10045115_52_Plan_Begruendung.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Kirkel/BBPL_Begruendung/BBPL_Begruendung_PDF_Kirkel/Bplan_Wohnbebauung_Weiherstrasse_29_33_10045115_68_Plan_Begruendung.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Kleinblittersdorf_II/BBPL_Textteil/BBPL_Textteil_PDF_Kleinblittersdorf/012_4_Auf_dem_Bies_Kapellenstrasse_4_Aenderung_Verlaengerung_Strasse_Am_Kirchberg.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kleinblittersdorf_II/BBPL_Textteil/BBPL_Textteil_PDF_Kleinblittersdorf/019_0_Im_Tirolerstueck_Am_Kirchberg.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kleinblittersdorf_II/BBPL_Textteil/BBPL_Textteil_PDF_Kleinblittersdorf/240_1_Ortskern_Kleinblittersdorf_I_Teilaenderung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kleinblittersdorf_II/BBPL_Textteil/BBPL_Textteil_PDF_Kleinblittersdorf/259_0_Kappelberg.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kleinblittersdorf_II/BBPL_Textteil/BBPL_Textteil_PDF_Kleinblittersdorf/260_0_Wohnbebauung_Saarbruecker_Strasse_110_114.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kleinblittersdorf_II/BBPL_Textteil/BBPL_Textteil_PDF_Kleinblittersdorf/326_4_Sole-Thermalbad_4_Aenderung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kleinblittersdorf_II/BBPL_Textteil/BBPL_Textteil_PDF_Kleinblittersdorf/405_0_Feldstrasse_II.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Kleinblittersdorf_II/BBPL_Textteil/BBPL_Textteil_PDF_Kleinblittersdorf/Auersmacherstrasse_6_8_0.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Kleinblittersdorf_II/BBPL_Textteil/BBPL_Textteil_PDF_Kleinblittersdorf/Buergersolarpark_Hartungshof_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kleinblittersdorf_II/BBPL_Textteil/BBPL_Textteil_PDF_Kleinblittersdorf/Ehemalige_Ziegelei_I_1_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kleinblittersdorf_II/BBPL_Textteil/BBPL_Textteil_PDF_Kleinblittersdorf/Erweiterung_Gewerbegebiet_Ehemalige_Ziegelei_II_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kleinblittersdorf_II/BBPL_Textteil/BBPL_Textteil_PDF_Kleinblittersdorf/Fichtenstrasse_Teilaenderung_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kleinblittersdorf_II/BBPL_Textteil/BBPL_Textteil_PDF_Kleinblittersdorf/Hasselberger_Almet_1_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kleinblittersdorf_II/BBPL_Textteil/BBPL_Textteil_PDF_Kleinblittersdorf/Kurgebiet_Sole_Thermalbad_Rilchingen_5_Aend.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kleinblittersdorf_II/BBPL_Textteil/BBPL_Textteil_PDF_Kleinblittersdorf/Neubau_Feuerwehrgeraetehaus_Kleinblittersdorf_0.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Kleinblittersdorf_II/BBPL_Textteil/BBPL_Textteil_PDF_Kleinblittersdorf/Rebenpark_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kleinblittersdorf_II/BBPL_Textteil/BBPL_Textteil_PDF_Kleinblittersdorf/Roemer_Eschringer_Strasse_1_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kleinblittersdorf_II/BBPL_Textteil/BBPL_Textteil_PDF_Kleinblittersdorf/Sport_Vereins_und_Trainingsgelaende_Kleinblittersdorf_0.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Kleinblittersdorf_II/BBPL_Textteil/BBPL_Textteil_PDF_Kleinblittersdorf/Wohnanlage_ehem_ev_Kirche_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Kleinblittersdorf_II/BBPL_Textteil/BBPL_Textteil_PDF_Kleinblittersdorf/Wohnbebauung_Kuchlinger_Strasse_14_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Losheim/BBPL_Plan/BBPL_Plan_PDF_Losheim/06_09_00_Ergaenzungssatzung_Elt.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Mandelbachtal_II/BBPL_Textteil/BBPL_Textteil_PDF_Mandelbachtal/72_0_F_Hunacker_Hof_Flaechennutzungsplanteilaenderung_Text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Mandelbachtal_II/BBPL_Textteil/BBPL_Textteil_PDF_Mandelbachtal/72_0_Hunacker_Hof_Text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Mandelbachtal_II/BBPL_Textteil/BBPL_Textteil_PDF_Mandelbachtal/73_0_Wohngebiet_Ehemalige_Gaertnerei_Zins_Text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Mandelbachtal_II/BBPL_Textteil/BBPL_Textteil_PDF_Mandelbachtal/74_0_Sportanlage_Huettenweg_3_Teilaenderung_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Mandelbachtal_II/BBPL_Textteil/BBPL_Textteil_PDF_Mandelbachtal/75_0_Wohn_und_Gewerbenutzung_ehem_Bauunternehmung_Niederlaender_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Mandelbachtal_II/BBPL_Textteil/BBPL_Textteil_PDF_Mandelbachtal/76_0_Wohngebiet_bei_der_Ziegelhuette_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Merchweiler/BBPL_Textteil/BBPL_Textteil_PDF_Merchweiler/024_02_2_Erweiterung_Klein_Containerdienst_ME_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Merchweiler/BBPL_Textteil/BBPL_Textteil_PDF_Merchweiler/044_0_Wohnbebauung_Kolpingstrasse_WE.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Merchweiler/BBPL_Textteil/BBPL_Textteil_PDF_Merchweiler/045_00_ASB_Servicewohnen_Merchtalblick_ME_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Merchweiler/BBPL_Textteil/BBPL_Textteil_PDF_Merchweiler/046_00_Goethestrasse_ME_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Merchweiler/BBPL_Textteil/BBPL_Textteil_PDF_Merchweiler/047_00_Kaesseiters_2BA_ME_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Merchweiler/BBPL_Textteil/BBPL_Textteil_PDF_Merchweiler/048_01_Verbrauchermarkt_an_der_L112_im_Solch_1_Aenderung_ME_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Merchweiler/BBPL_Textteil/BBPL_Textteil_PDF_Merchweiler/049_00_Aufm_Hollerstock_3_ME_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Merchweiler/BBPL_Textteil/BBPL_Textteil_PDF_Merchweiler/050_00_Wohnbebauung_Ecke_Berliner_Strasse_Stettiner_Strasse_ME_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Merchweiler/BBPL_Textteil/BBPL_Textteil_PDF_Merchweiler/051_00_Wohnbebauung_Ende_Franzstrasse_WE_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Merchweiler/BBPL_Textteil/BBPL_Textteil_PDF_Merchweiler/052_00_Wohnbebauung_Ende_Schiffweilerstrasse_WE_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Merchweiler/BBPL_Textteil/BBPL_Textteil_PDF_Merchweiler/053_00_Wohnbebauung_Zum_Striedt_WE_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Merzig/BBPL_Begruendung/VEP_Lidl_Filiale_Rieffstrasse_Begruendung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Merzig/BBPL_Textteil/BBPL_Textteil_PDF_Merzig/10042113_007_6_Bruchwies_Besseringen_VI_Aenderung_Texte.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Merzig/BBPL_Textteil/BBPL_Textteil_PDF_Merzig/10042113_031_1_Unten_in_Irzentaelchen_1_Aenderung_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Merzig/BBPL_Textteil/BBPL_Textteil_PDF_Merzig/10042113_107_0_Gewerbegebiet_Auf_der_Haardt_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Merzig/BBPL_Textteil/BBPL_Textteil_PDF_Merzig/10042113_109_0_Rotensteiner_Weg_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Merzig/BBPL_Textteil/BBPL_Textteil_PDF_Merzig/VEP_Aldi_Filiale_Merzig_Rieffstrasse_2020_Texte.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Merzig/BBPL_Textteil/BBPL_Textteil_PDF_Merzig/VEP_Ehemalige_Markthalle_I_Texte.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Merzig/BBPL_Textteil/BBPL_Textteil_PDF_Merzig/VEP_Hinter_Fusshaus.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Merzig/BBPL_Textteil/BBPL_Textteil_PDF_Merzig/VEP_Klosterkuppe.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Merzig/BBPL_Textteil/BBPL_Textteil_PDF_Merzig/VEP_Lidl_Filiale_Rieffstrasse_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Merzig/BBPL_Textteil/BBPL_Textteil_PDF_Merzig/VEP_REWE_Markt_Donatusplatz_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Merzig/BBPL_Textteil/BBPL_Textteil_PDF_Merzig/VEP_Sehlaecker_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Merzig/BBPL_Textteil/BBPL_Textteil_PDF_Merzig/VEP_Sondergebiet_Hotel.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Merzig/BBPL_Textteil/BBPL_Textteil_PDF_Merzig/VEP_Wohn_und_Dienstleistungszentrum_am_Gesundheitscampus.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Nalbach/BBPL_Textteil/BBPL_Textteil_PDF_Nalbach/10044113_213_Zimmerbach_2_BA_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Nalbach/BBPL_Textteil/BBPL_Textteil_PDF_Nalbach/10044113_215_Gewerbegebiet_Primsaue_II_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Nalbach/BBPL_Textteil/BBPL_Textteil_PDF_Nalbach/10044113_216_Westlich_der_Bierbachstrasse_Texte.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Nalbach/BBPL_Textteil/BBPL_Textteil_PDF_Nalbach/10044113_217_02_Im_Bruch_ober_der_Chausse_2_Aenderung_Texte.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Nalbach/BBPL_Textteil/BBPL_Textteil_PDF_Nalbach/10044113_218_Saarwellinger_Strasse_1_BA_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Nalbach/BBPL_Textteil/BBPL_Textteil_PDF_Nalbach/10044113_226_Unten_Am_Augarten_Texte.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Nalbach/BBPL_Textteil/BBPL_Textteil_PDF_Nalbach/10044113_411_Doernerweg_2_BA_2_Aenderung_Texte.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Nalbach/BBPL_Textteil/BBPL_Textteil_PDF_Nalbach/10044113_611_Jaechterstrasse_Satzung_Texte.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Neunkirchen/BBPL_Textteil/BBPL_Textteil_PDF_Neunkirchen/BPlan_Nr_132_Texte_gesamt.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Neunkirchen/BBPL_Textteil/BBPL_Textteil_PDF_Neunkirchen/Grubenstrasse_1_Aend_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Neunkirchen/BBPL_Textteil/BBPL_Textteil_PDF_Neunkirchen/NK_BPlan_Nr_009_Zusammengefuehrt_Uebersicht_Texteil.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Neunkirchen/BBPL_Textteil/BBPL_Textteil_PDF_Neunkirchen/NK_BPlan_Nr_017A_Texte_komplett.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Nonnweiler/BBPL_Textteil/BBPL_Textteil_PDF_Nonnweiler/Ende_Strasse_Am_Kapellenhuegel_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Nonnweiler/BBPL_Textteil/BBPL_Textteil_PDF_Nonnweiler/Gewerbegebiet_An_der_B52_3_Aenderung_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Nonnweiler/BBPL_Textteil/BBPL_Textteil_PDF_Nonnweiler/Hinter_Kraehenbusch_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Nonnweiler/BBPL_Textteil/BBPL_Textteil_PDF_Nonnweiler/Jugendzentrum_am_Hochwaldbad_Satzung_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Nonnweiler/BBPL_Textteil/BBPL_Textteil_PDF_Nonnweiler/Noerdlich_der_Strasse_in_der_Seiters_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Nonnweiler/BBPL_Textteil/BBPL_Textteil_PDF_Nonnweiler/Solaranlage_Handenberg_Pescheid_Teil_Handenberg_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Nonnweiler/BBPL_Textteil/BBPL_Textteil_PDF_Nonnweiler/Solaranlage_Handenberg_Pescheid_Teil_Pescheid_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Nonnweiler/BBPL_Textteil/BBPL_Textteil_PDF_Nonnweiler/Verlaengerung_Wendalinusstrasse_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Nonnweiler/BBPL_Textteil/BBPL_Textteil_PDF_Nonnweiler/Wohnmobilstellplatz_Alter_Sportplatz_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Puettlingen/BBPL_Textteil/BBPL_Textteil_PDF_Puettlingen/Engelfanger_Schacht_Kirchstrasse_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Puettlingen/BBPL_Textteil/BBPL_Textteil_PDF_Puettlingen/Gewerbegebiet_Etzenhofen_1_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Puettlingen/BBPL_Textteil/BBPL_Textteil_PDF_Puettlingen/Gewerbegebiet_in_der_Breitwies_Sprenger_Strasse.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Puettlingen/BBPL_Textteil/BBPL_Textteil_PDF_Puettlingen/Oberwies_III_BA_2_Aend.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Puettlingen/BBPL_Textteil/BBPL_Textteil_PDF_Puettlingen/Ortsmitte_Koellerbach_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Puettlingen/BBPL_Textteil/BBPL_Textteil_PDF_Puettlingen/Pflegezentrum_am_Bahnhof.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Puettlingen/BBPL_Textteil/BBPL_Textteil_PDF_Puettlingen/Stadtpark_Puettlingen_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Puettlingen/BBPL_Textteil/BBPL_Textteil_PDF_Puettlingen/Stadtpark_Puettlingen_1_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Quierschied/BBPL_Textteil/BBPL_Textteil_PDF_Quierschied/Ackerstrasse_Q1202_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Quierschied/BBPL_Textteil/BBPL_Textteil_PDF_Quierschied/G_507_Umlegung_Strasse_Zur_Berghalde_Ost_Text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Quierschied/BBPL_Textteil/BBPL_Textteil_PDF_Quierschied/G_508_Zwischen_Campus_und_Solarpark_Teil_A.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Quierschied/BBPL_Textteil/BBPL_Textteil_PDF_Quierschied/Goethestrasse.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Quierschied/BBPL_Textteil/BBPL_Textteil_PDF_Quierschied/Konzertwald_Goettelborn_G505_2_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Quierschied/BBPL_Textteil/BBPL_Textteil_PDF_Quierschied/Umverlegung_Strasse_Zur_Bergehalde_Ost_G507_1_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Quierschied/BBPL_Textteil/BBPL_Textteil_PDF_Quierschied/Zwischen_Campus_und_Solarpark_Teil_B_G508_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Riegelsberg/BBPL_Textteil/BBPL_Textteil_PDF_Riegelsberg/Erweiterung_Grundschule_Hilschbach_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Riegelsberg/BBPL_Textteil/BBPL_Textteil_PDF_Riegelsberg/Erweiterung_we_cycle.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Riegelsberg/BBPL_Textteil/BBPL_Textteil_PDF_Riegelsberg/Ev_Kirchengemeinde_Guechenbach_KITA_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Riegelsberg/BBPL_Textteil/BBPL_Textteil_PDF_Riegelsberg/Gewerbepark_Betonsteinfabrik.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Riegelsberg/BBPL_Textteil/BBPL_Textteil_PDF_Riegelsberg/Mischnutzung_Walpershofer_Str_Saarbruecker_Str_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Riegelsberg/BBPL_Textteil/BBPL_Textteil_PDF_Riegelsberg/Neugestaltung_Vorplatz_Riegelsberghalle_Lidl_1_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Begruendung/BBPL_Begruendung_PDF_Saarlouis/Auf_der_Wies_1_Aend_10044115_129_1_Begruendung.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Begruendung/BBPL_Begruendung_PDF_Saarlouis/Bahnhofstrasse_10044115_140_0_Begruendung.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Begruendung/BBPL_Begruendung_PDF_Saarlouis/Bruchwiesenstrasse_10044115_142_0_Begruendung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Begruendung/BBPL_Begruendung_PDF_Saarlouis/Kaserne_X_Choisyring_10044115_146_0_Begruendung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Begruendung/BBPL_Begruendung_PDF_Saarlouis/Nahversorgungsstandpunkt_Am_Kirchenbach_10044115_16_1_Begruendung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Begruendung/BBPL_Begruendung_PDF_Saarlouis/Noerdliche_St_Avolder_Strasse_10044115_144_0_Begruendung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Begruendung/BBPL_Begruendung_PDF_Saarlouis/Pfarr_und_Jugendheim_Beaumarais_1_Aend_10044115_124_1_Begruendung.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Begruendung/BBPL_Begruendung_PDF_Saarlouis/Rosenthalstrasse_10044115_134_0_Begruendung.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Begruendung/BBPL_Begruendung_PDF_Saarlouis/Sondergebiet_CO2_arme_Stahlproduktion_10044115_11_7_Begruendung.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Am_Friedhof_Lisdorf_10044115_135_0_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Anne_Frank_Schule_10044115_46_3_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Astra_Jildis_Gelaende_10044115_115_0.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Auf_der_Dellt_Aenderung_Nr_7_10044115_38_7.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Auf_der_Dellt_Aenderung_Nr_8_10044115_38_8_Texte.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Auf_der_Wies_10044115_129_0_text.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Buerger_Solarpark_Roden_10044115_21_2_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Erweiterung_Firma_Rietmann_Saarlouis_Lisdorf_10044115_88_1_Texte.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Felsberger_Strasse_10044115_141_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Gerberstrasse_Rodener_Schanze_10044115_130_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Gerichtsstrasse_10044115_125_0_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Industriegebiet_Lisdorfer_Berg_1_Aenderung_10044115_42_1_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Lebacher_Strasse_10044115_127_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Lisdorf_Provinzialstrasse_242_10044115_122_0_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Lohestrasse_10044115_136_0_text.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Lothringer_Strasse_10044115_133_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Luxemburger_Ring_10044115_126_0_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Metzer_Strasse_Neue_Welt_Strasse_10044115_119_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Pfarr_und_Jugendheim_Beaumarais_10044115_124_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Provinzialstrasse_10044115_120_0_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Quartier_Friedensstrasse_10044115_121_0_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Reneauldstrasse_10044115_117_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Rosenthalstrasse_10044115_134_0_Text.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Seniorenresidenz_Huelzweilerstrasse_10044115_138_0_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Suedliche_Provinzialstrasse_10044115_128_0_text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Verlaengerte_Muehlenlaengtstrasse_10044115_139_0_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Saarlouis/BBPL_Textteil/BBPL_Textteil_PDF_Saarlouis/Wohnbebauung_suedlich_der_St_Avolder_Strasse_10044115_118_0.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Schmelz/BBPL_Textteil/BBPL_Textteil_PDF_Schmelz/023_0_Zu_den_Eichen_Texte.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Schmelz/BBPL_Textteil/BBPL_Textteil_PDF_Schmelz/041_1_Im_Sturn_3_BA_1_Aenderung_Texte.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Schmelz/BBPL_Textteil/BBPL_Textteil_PDF_Schmelz/066_1_Talbachbereich_1_Aenderung_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Schmelz/BBPL_Textteil/BBPL_Textteil_PDF_Schmelz/070_2_Enkeltrieschen_2_Aenderung_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Schmelz/BBPL_Textteil/BBPL_Textteil_PDF_Schmelz/073_0_Gewerbegebiet_Ost_Einfache_Aenderung_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Schwalbach/BBPL_Textteil/BBPL_Textteil_PDF_Schwalbach/15_00_Wohngebiet_ehem_Gartencenter_Weber_2_BA_Texte.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/SulzbachII/BBPL_Textteil/BBPL_Textteil_PDF_Sulzbach/BPlan_Nr_53_Am_Muehlengraben_Text.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/SulzbachII/BBPL_Textteil/BBPL_Textteil_PDF_Sulzbach/BPlan_Nr_67_Markt_Altenwald_Text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/SulzbachII/BBPL_Textteil/BBPL_Textteil_PDF_Sulzbach/BPlan_Nr_68B_Koppsgraben_Text.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/SulzbachII/BBPL_Textteil/BBPL_Textteil_PDF_Sulzbach/Ehemalige_Wilhemschule.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/SulzbachII/BBPL_Textteil/BBPL_Textteil_PDF_Sulzbach/Saarbruecker_Strasse_98_0_text.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Tholey_II/BBPL_Textteil/BBPL_Textteil_PDF_Tholey/119_0_Wohngebiet_am_Waldstadion_HA19_Text.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Ueberherrn/BBPL_Textteil/BBPL_Textteil_PDF_Ueberherrn/10044119_054_2_Wohngebiet_Klensch_2_Aenderung_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/VoelklingenII/BBPL_Textteil/BBPL_Textteil_PDF_Voelklingen/1075_BP_I_71_6_Aenderung_Am_Leh.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/VoelklingenII/BBPL_Textteil/BBPL_Textteil_PDF_Voelklingen/1076_BP_I_74_2_Aenderung_Gesundheitszentrum.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/VoelklingenII/BBPL_Textteil/BBPL_Textteil_PDF_Voelklingen/1077_BP_II_21_Wohnen_am_Buergerpark.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/VoelklingenII/BBPL_Textteil/BBPL_Textteil_PDF_Voelklingen/1078_BP_II_71_4_Aenderung_Rinzelrech.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/VoelklingenII/BBPL_Textteil/BBPL_Textteil_PDF_Voelklingen/7019_BP_VII_94_Bolzplatz_Fuerstenhausen.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/VoelklingenII/BBPL_Textteil/BBPL_Textteil_PDF_Voelklingen/9012_BP_VIII_54_Handwerker_Park.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Wallerfangen/BBPL_Textteil/BBPL_Textteil_PDF_Wallerfangen/25_Vorhabenbezogener_BPlan_Wohnanlage_Zur_alten_Gaertnerei.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  },
+  "https://geoportal.saarland.de/bplan/Weiskirchen/BBPL_Textteil/BBPL_Textteil_PDF_Weiskirchen/10042117_025_0_Lebensmittelmarkt_auf_der_Gemarkung_Oberthailen_Texte.pdf": {
+   "status": "no_text"
+  },
+  "https://geoportal.saarland.de/bplan/Weiskirchen/BBPL_Textteil/BBPL_Textteil_PDF_Weiskirchen/10042117_039_0_GE_Nahversorgung_Oberthailen_Texte.pdf": {
+   "limit": 8000000,
+   "status": "too_large"
+  }
+ },
+ "version": 1
+}
